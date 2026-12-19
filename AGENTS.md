@@ -1,0 +1,15 @@
+# AGENTS.md – .github
+
+Organisation profile and default community files of Open Conventions, a public, neutral standard.
+
+## Commands
+
+- `scripts/check` – the check gate (licences, EditorConfig, Markdown, links, typos) inside the Nix
+  dev shell.
+
+## Hard rules
+
+- Everything is written in English and never names a real organisation, person or customer.
+- These files apply to every repository of the organisation that has none of its own; keep them
+  general.
+- Commit, push and publish only on the operator's explicit instruction.
