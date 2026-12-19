@@ -1,6 +1,7 @@
 # AGENTS.md – .github
 
 Organisation profile and default community files of Open Conventions, a public, neutral standard.
+How the project works, its decisions and its roadmap live in the repository `handbook`.
 
 ## Commands
 

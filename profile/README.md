@@ -12,6 +12,7 @@ back as neutral proposals.
 | [brand-base](https://github.com/openconventions/brand-base) | A brand as versioned files: names, formats, colours, release |
 | [design-system-base](https://github.com/openconventions/design-system-base) | Token vocabulary, modes, outputs and checks for a design system |
 | [examples](https://github.com/openconventions/examples) | A fictional organisation that uses all three |
+| [handbook](https://github.com/openconventions/handbook) | How the project works: decisions, roadmap, working agreements |
 
 Built on open standards: DTCG design tokens, JSON Schema, BCP 14, Semantic Versioning, Keep a
 Changelog, MADR, REUSE and AGENTS.md.
