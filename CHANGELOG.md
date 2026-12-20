@@ -9,3 +9,4 @@ All notable changes to this repository are documented here. The format follows
 ### Added
 
 - Repository scaffold: dev shell, check gate, licences (REUSE), agent instructions.
+- `profile/README.md` lists the repository `common`, which holds what every base shares.
