@@ -25,6 +25,10 @@ path = [
   ".envrc",
   ".markdownlint-cli2.yaml",
   ".editorconfig-checker.json",
+  "external/**",
+  "repository.toml",
+  ".github/**",
+  ".typos.toml",
   ".claude/**",
   "REUSE.toml",
 ]
