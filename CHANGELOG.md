@@ -10,6 +10,7 @@ All notable changes to this repository are documented here. The format follows
 
 - Repository scaffold: dev shell, check gate, licences (REUSE), agent instructions.
 - `profile/README.md` lists the repository `common`, which holds what every base shares.
+- `profile/external/brand/`: the logo, vendored from the release of `brand`.
 
 ### Changed
 
@@ -20,3 +21,6 @@ All notable changes to this repository are documented here. The format follows
 - `CONTRIBUTING.md` points to the release contract in `common`, names the licences of the kit,
   the dev shell, the agent rules and where decisions and questions go.
 - `README.md` says that GitHub applies the default files only while this repository is public.
+- `profile/README.md` is new: the logo, what you get, where to start and how it works, in short
+  words. `README.md`, `CONTRIBUTING.md` and `SECURITY.md` follow the look of the project's pages
+  (decision 0034 of the project handbook).

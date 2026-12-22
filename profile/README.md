@@ -1,35 +1,55 @@
-# Open Conventions
+<!-- markdownlint-disable-file MD041 -->
 
-Shared, versioned conventions for handbooks, brands and design systems. **Comply or explain.**
+<div align="center">
 
-Open Conventions is for organisations. Their people use it, and above all their AI agents, which
-read the rules and keep the repositories in line with them.
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="external/brand/logo/svg/open-conventions-logo-horizontal-color-on-dark.svg">
+  <img alt="Open Conventions" width="440"
+    src="external/brand/logo/svg/open-conventions-logo-horizontal-color-on-light.svg">
+</picture>
 
-**Status:** pre-release. The specifications are drafts (version 0.1.0); there is no public release
-yet.
+**Shared conventions for handbooks, brands and design systems.**<br>
+Good defaults for your organisation, readable by people and AI agents.
 
-An organisation adopts a release of a base and keeps a copy of it in its own repositories. It sets
-parameters, adds its own rules and may deviate from any rule if it gives a reason. A new release
-arrives as a pull request. What an organisation learns goes back to the catalogue as a proposal,
-written without the organisation's name.
+[Get started](https://github.com/openconventions/handbook-base) ·
+[See an example](https://github.com/openconventions/examples) ·
+[Roadmap](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md)
 
-## Start here
+</div>
 
-- To adopt Open Conventions, give your agent the skill `adopt-open-conventions` from
-  [handbook-base](https://github.com/openconventions/handbook-base).
-- To see the result, look at Example Co, a fictional organisation in
-  [examples](https://github.com/openconventions/examples).
+## 🌱 What you get
 
-## Repositories
-
-| Repository | What it is |
+| Base | What it gives you |
 | --- | --- |
-| [handbook-base](https://github.com/openconventions/handbook-base) | Rule catalogue and format for an organisation's handbook, for people and AI agents |
-| [brand-base](https://github.com/openconventions/brand-base) | A brand as versioned files: names, formats, colours, release |
-| [design-system-base](https://github.com/openconventions/design-system-base) | Token vocabulary, modes, outputs and checks for a design system |
-| [common](https://github.com/openconventions/common) | What every base shares: release and tooling contracts, extension model, glossary, release library and schemas |
-| [examples](https://github.com/openconventions/examples) | A fictional organisation that uses all three |
-| [handbook](https://github.com/openconventions/handbook) | How the project works: decisions, roadmap, working agreements |
+| 📚&nbsp;**[Handbook](https://github.com/openconventions/handbook-base)** | 72 rules with reasons, in English and German. Pick what fits, add your own. |
+| 🎨&nbsp;**[Brand](https://github.com/openconventions/brand-base)** | Logos, colours and fonts from one source, built and checked. |
+| 🧩&nbsp;**[Design system](https://github.com/openconventions/design-system-base)** | One vocabulary for design tokens, with modes and contrast checks. |
 
-Built on open standards: DTCG design tokens, JSON Schema, BCP 14, Semantic Versioning, Keep a
-Changelog, MADR, REUSE and AGENTS.md.
+Use one of them or all three. The design system builds on the brand.
+
+## 🚀 Start here
+
+Give your AI agent the skill
+[`adopt-open-conventions`](https://github.com/openconventions/handbook-base/tree/main/skills/adopt-open-conventions)
+and tell it about your organisation. It asks what only you can decide and sets up the rest.
+You would rather do it by hand? The
+[quick start](https://github.com/openconventions/handbook-base/blob/main/docs/quick-start.md)
+shows each step.
+
+## 🧭 How it works
+
+1. **Adopt** a release. It stays in your repositories, unchanged and checked.
+2. **Adapt** it: choose packs, set parameters, add your own rules.
+3. **Depart** from a rule when you have a reason, and write the reason down.
+4. **Update** when you like. Every release says what changed.
+
+## 📦 More repositories
+
+- [examples](https://github.com/openconventions/examples): a fictional organisation that uses all three
+- [common](https://github.com/openconventions/common): what the three share
+- [brand](https://github.com/openconventions/brand): our own logo and colours, built with brand-base
+- [handbook](https://github.com/openconventions/handbook): our decisions and roadmap
+
+<sub>Pre-release: formats can still change before 1.0. Built on open standards such as DTCG design
+tokens, JSON Schema, Semantic Versioning and AGENTS.md.</sub>

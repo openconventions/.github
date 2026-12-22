@@ -1,10 +1,43 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="profile/external/brand/logo/svg/open-conventions-logo-horizontal-color-on-dark.svg">
+  <img alt="Open Conventions" width="340"
+    src="profile/external/brand/logo/svg/open-conventions-logo-horizontal-color-on-light.svg">
+</picture>
+
 # .github
 
-Organisation profile and default community files of Open Conventions. GitHub shows
-[`profile/README.md`](profile/README.md) on the organisation page and uses
-[`CONTRIBUTING.md`](CONTRIBUTING.md) and [`SECURITY.md`](SECURITY.md) for every repository of the
-organisation that has none of its own.
+**The front page of Open Conventions on GitHub.**<br>
+The organisation profile, and the community files for every repository without its own.
 
-GitHub applies these files only while this repository is public. Until publication (phase 5 of the
-[roadmap](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md)) it is private,
-so they have no effect yet.
+[Profile](profile/README.md) ·
+[Contributing](CONTRIBUTING.md) ·
+[Security](SECURITY.md) ·
+[Open&nbsp;Conventions][open-conventions]
+
+</div>
+
+## 🧭 How it works
+
+GitHub shows the [profile](profile/README.md) on the organisation's page. It uses the notes on
+[contributing](CONTRIBUTING.md) and [security](SECURITY.md) in every repository that has none of
+its own.
+
+This works only while this repository is public. Until the project is
+[published](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md), the files have
+no effect.
+
+## 🤝 Contribute
+
+`scripts/check` is the gate, in the Nix dev shell. The rules for agents are in
+[AGENTS.md](AGENTS.md).
+
+## 📜 Licence
+
+Texts: CC BY 4.0. Scripts and configuration: Apache-2.0. The logo keeps
+[its own terms](LICENSES/LicenseRef-OpenConventions-Brand.txt). Details:
+[`REUSE.toml`](REUSE.toml).
+
+[open-conventions]: https://github.com/openconventions
