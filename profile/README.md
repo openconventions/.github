@@ -23,7 +23,7 @@ Good defaults for your organisation, readable by people and AI agents.
 
 | Base | What it gives you |
 | --- | --- |
-| 📚&nbsp;**[Handbook](https://github.com/openconventions/handbook-base)** | 72 rules with reasons, in English and German. Pick what fits, add your own. |
+| 📚&nbsp;**[Handbook](https://github.com/openconventions/handbook-base)** | 70 rules with reasons, in English and German. Pick what fits, add your own. |
 | 🎨&nbsp;**[Brand](https://github.com/openconventions/brand-base)** | Logos, colours and fonts from one source, built and checked. |
 | 🧩&nbsp;**[Design system](https://github.com/openconventions/design-system-base)** | One vocabulary for design tokens, with modes and contrast checks. |
 
@@ -44,6 +44,12 @@ shows each step.
 2. **Adapt** it: choose packs, set parameters, add your own rules.
 3. **Depart** from a rule when you have a reason, and write the reason down.
 4. **Update** when you like. Every release says what changed.
+
+## 🤖 Written with AI
+
+Most texts and code here were written by AI agents, mainly Claude, based on the handbooks and
+decisions of people. People set the direction and answer for what is published. Agents also make the
+releases, on the owner's standing instruction.
 
 ## 📦 More repositories
 

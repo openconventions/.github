@@ -1,6 +1,7 @@
 # 🤝 Contributing to Open Conventions
 
-Thank you for helping. These conventions grow from what proves itself in real organisations.
+Thank you for helping. Most of these conventions come from the daily work of real organisations; a
+pack that no organisation has tried yet says so.
 
 ## 💡 Proposing a change
 
@@ -13,6 +14,12 @@ Thank you for helping. These conventions grow from what proves itself in real or
 4. Say which version a change needs (see the release contract in `common`, file
    `spec/releases.md`): a new `MUST` rule, a renamed file or token and a removed name are major
    changes.
+
+## 🤖 Changes written with AI
+
+They are welcome; this project is written with AI agents itself. Say in the pull request that you used
+one and for what. You have read and understood the whole change and can answer questions about it. We
+close pull requests that nobody has read before sending.
 
 ## 🔧 Setup and checks
 
