@@ -14,6 +14,8 @@ All notable changes to this repository are documented here. The format follows
 
 ### Changed
 
+- This repository follows the handbook of the project, vendored in `external/handbook/`: a
+  declaration in `repository.toml`, the same check gate as the other repositories and Git hooks.
 - `profile/README.md` describes conventions that organisations adopt (not inherit), the audience,
   the pre-release status and where to start.
 - `SECURITY.md` states that reports go through private vulnerability reporting once the
