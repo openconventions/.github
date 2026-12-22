@@ -23,7 +23,8 @@ Every repository has a Nix dev shell (`nix develop`, or direnv) and one check ga
 
 - Rules for AI agents: each repository's `AGENTS.md`.
 - Decisions and why they were taken: the repository `handbook`, folder `docs/decisions`.
-- Questions: open an issue in the repository concerned (once the repositories are public).
+- Documentation: [openconventions.github.io](https://openconventions.github.io).
+- Questions: open an issue in the repository concerned.
 
 ## 📜 Licence of contributions
 
