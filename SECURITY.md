@@ -4,15 +4,13 @@ Please do not report security problems in public issues.
 
 ## 🔒 Reporting
 
-Once the repositories are public, report problems privately through GitHub's private
-vulnerability reporting: the "Report a vulnerability" button on the repository's Security tab. We
-confirm receipt within seven days and agree on a disclosure date with you before anything is
-published. Until then the repositories are private and there are no outside users.
+Use the button "Report a vulnerability" on the Security tab of the repository. Only the maintainers
+see the report. We confirm it within seven days and agree on a date with you before anything is
+published.
 
 ## 📦 Supported versions
 
-There are no public releases yet. Once there are, the latest release of each repository is
-supported (before 1.0).
+The latest release of each repository. A fix comes as a new release; published releases never change.
 
 ## 🎯 Scope
 

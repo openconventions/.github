@@ -12,6 +12,7 @@
 **Shared conventions for handbooks, brands and design systems.**<br>
 Good defaults for your organisation, readable by people and AI agents.
 
+[Documentation](https://openconventions.github.io) ·
 [Get started](https://github.com/openconventions/handbook-base) ·
 [See an example](https://github.com/openconventions/examples) ·
 [Roadmap](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md)
