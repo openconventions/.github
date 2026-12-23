@@ -14,6 +14,9 @@ All notable changes to this repository are documented here. The format follows
 
 ### Changed
 
+- `SECURITY.md` promises no response time any more, `CONTRIBUTING.md` says what is expected of changes
+  written with AI, and the profile says that most of the work was written with AI agents and who
+  answers for it.
 - This repository follows the handbook of the project, vendored in `external/handbook/`: a
   declaration in `repository.toml`, the same check gate as the other repositories and Git hooks.
 - `profile/README.md` describes conventions that organisations adopt (not inherit), the audience,
