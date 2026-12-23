@@ -4,9 +4,9 @@ Please do not report security problems in public issues.
 
 ## 🔒 Reporting
 
-Use the button "Report a vulnerability" on the Security tab of the repository. Only the maintainers
-see the report. This is a small project and promises no response time. We agree on a date with you
-before anything is published.
+Use the button "Report a vulnerability" in the security section of the repository. Only the
+maintainers see the report. This is a small project and promises no response time. We agree on a
+date with you before anything is published.
 
 ## 📦 Supported versions
 
