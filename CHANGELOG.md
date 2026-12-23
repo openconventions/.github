@@ -14,6 +14,7 @@ All notable changes to this repository are documented here. The format follows
 
 ### Changed
 
+- The contributing guide says where the conventions come from, and how to take part without Nix.
 - `SECURITY.md` promises no response time any more, `CONTRIBUTING.md` says what is expected of changes
   written with AI, and the profile says that most of the work was written with AI agents and who
   answers for it.

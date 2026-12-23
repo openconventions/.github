@@ -25,10 +25,6 @@ GitHub shows the [profile](profile/README.md) on the organisation's page. It use
 [contributing](CONTRIBUTING.md) and [security](SECURITY.md) in every repository that has none of
 its own.
 
-This works only while this repository is public. Until the project is
-[published](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md), the files have
-no effect.
-
 ## 🤝 Contribute
 
 `scripts/check` is the gate, in the Nix dev shell. The rules for agents are in

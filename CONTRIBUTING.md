@@ -1,7 +1,8 @@
 # 🤝 Contributing to Open Conventions
 
-Thank you for helping. Most of these conventions come from the daily work of real organisations; a
-pack that no organisation has tried yet says so.
+Thank you for helping. Most of these conventions come from the daily work of eight organisations
+around the maintainer; nobody else has adopted them yet. A pack that no organisation has tried yet
+says so.
 
 ## 💡 Proposing a change
 
@@ -9,8 +10,8 @@ pack that no organisation has tried yet says so.
    reason, not a preference.
 2. Formulate it neutrally: no names of organisations, products or customers, examples with
    fictional names.
-3. Open a pull request in English with a Conventional Commits title and an entry in the
-   repository's `CHANGELOG.md` under "Unreleased".
+3. Open a pull request in English with a Conventional Commits title and an entry under
+   "Unreleased" where the repository has a `CHANGELOG.md`.
 4. Say which version a change needs (see the release contract in `common`, file
    `spec/releases.md`): a new `MUST` rule, a renamed file or token and a removed name are major
    changes.
@@ -23,8 +24,10 @@ close pull requests that nobody has read before sending.
 
 ## 🔧 Setup and checks
 
-Every repository has a Nix dev shell (`nix develop`, or direnv) and one check gate,
-`scripts/check`, which runs inside it. A pull request is ready when the gate is green.
+Every repository has a dev shell for [Nix](https://nixos.org/download/) with flakes turned on
+(`nix develop`, or direnv) and one check gate, `scripts/check`, which runs inside it. Without Nix,
+open the pull request anyway: the gate runs there too, except in `examples`, where we run it. A
+pull request is ready when the gate is green.
 
 ## 🧭 Where things are
 
