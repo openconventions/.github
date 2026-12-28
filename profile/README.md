@@ -12,7 +12,7 @@
 **Shared conventions for handbooks, brands and design systems.**<br>
 Good defaults for your organisation, readable by people and AI agents.
 
-[Documentation](https://openconventions.github.io) ·
+[Documentation](https://github.com/openconventions/handbook-base#-documentation) ·
 [Get started](https://github.com/openconventions/handbook-base) ·
 [See an example](https://github.com/openconventions/examples) ·
 [Roadmap](https://github.com/openconventions/handbook/blob/main/docs/roadmap.md)
@@ -23,7 +23,7 @@ Good defaults for your organisation, readable by people and AI agents.
 
 | Base | What it gives you |
 | --- | --- |
-| 📚&nbsp;**[Handbook](https://github.com/openconventions/handbook-base)** | 70 rules with reasons, in English and German. Pick what fits, add your own. |
+| 📚&nbsp;**[Handbook](https://github.com/openconventions/handbook-base)** | Rules with reasons, in English and German. Pick what fits, add your own. |
 | 🎨&nbsp;**[Brand](https://github.com/openconventions/brand-base)** | Logos, colours and fonts from one source, built and checked. |
 | 🧩&nbsp;**[Design system](https://github.com/openconventions/design-system-base)** | One vocabulary for design tokens, with modes and contrast checks. |
 
