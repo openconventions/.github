@@ -22,11 +22,14 @@ All notable changes to this repository are documented here. The format follows
   declaration in `repository.toml`, the same check gate as the other repositories and Git hooks.
 - `profile/README.md` describes conventions that organisations adopt (not inherit), the audience,
   the pre-release status and where to start.
-- `SECURITY.md` states that reports go through private vulnerability reporting once the
-  repositories are public, the supported versions and the scope that matters most.
+- `SECURITY.md` states that reports go through private vulnerability reporting, the supported
+  versions, where a fix is announced and the scope that matters most.
 - `CONTRIBUTING.md` points to the release contract in `common`, names the licences of the kit,
   the dev shell, the agent rules and where decisions and questions go.
-- `README.md` says that GitHub applies the default files only while this repository is public.
+- `CONTRIBUTING.md` explains `dist/` and the approval of a first run, and asks contributors to
+  confirm that they may submit their work; a pull request template asks for the problem and the use
+  of AI.
+- The links to the documentation lead to the repositories until the website is online.
 - `profile/README.md` is new: the logo, what you get, where to start and how it works, in short
   words. `README.md`, `CONTRIBUTING.md` and `SECURITY.md` follow the look of the project's pages
   (decision 0034 of the project handbook).

@@ -17,6 +17,7 @@ Read `.agents/handbook.md` first: it is the handbook of the project, vendored in
 
 ## Hard rules
 
+- This repository has no releases and no `VERSION`: GitHub reads its main branch.
 - These files apply to every repository of the organisation that has none of its own; keep them
   general.
 - `vendir sync` copies the logo from a release of `brand` into `profile/external/brand/`.
