@@ -18,6 +18,7 @@ path = [
   "tests/**",
   "flake.nix",
   "flake.lock",
+  "renovate.json",
   ".editorconfig",
   ".gitattributes",
   ".gitignore",
